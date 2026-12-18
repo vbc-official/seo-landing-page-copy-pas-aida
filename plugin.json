@@ -1,0 +1,17 @@
+{
+  "name": "seo-landing-page-copy-pas-aida",
+  "displayName": "Conversion Landing Page Copywriting Using Value-First Frameworks (Viết nội dung Landing Page chuyển đổi cao theo mô hình PAS và AIDA)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-landing-page-copy-pas-aida",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conversion Landing Page Copywriting Using Value-First Frameworks | Viết nội dung Landing Page chuyển đổi cao theo mô hình PAS và AIDA - Soạn thảo nội dung trang đích tập trung chuyển",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-landing-page-copy-pas-aida (Viết nội dung Landing Page chuyển đổi cao theo mô hình PAS và AIDA) to my current task",
+    "Validate inputs and checklist for seo-landing-page-copy-pas-aida"
+  ]
+}
